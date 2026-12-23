@@ -3,19 +3,19 @@
     "name": "screen-x",
     "description": "Just an open source screen recorder",
     "stars": 81,
-    "forks": 5,
+    "forks": 6,
     "language": "Kotlin",
     "html_url": "https://github.com/gtxPrime/screen-x",
-    "updated_at": "2026-12-22T08:06:32Z"
+    "updated_at": "2026-12-23T07:37:10Z"
   },
   {
     "name": "arrow-escape",
     "description": "Just a flutter game of making arrows out of the grid (viral game)",
-    "stars": 75,
-    "forks": 16,
+    "stars": 76,
+    "forks": 17,
     "language": "Dart",
     "html_url": "https://github.com/gtxPrime/arrow-escape",
-    "updated_at": "2026-12-19T11:47:43Z"
+    "updated_at": "2026-12-23T06:58:37Z"
   },
   {
     "name": "Mind-Mint",
@@ -148,9 +148,9 @@
     "description": "",
     "stars": 0,
     "forks": 0,
-    "language": "HTML",
+    "language": "JavaScript",
     "html_url": "https://github.com/gtxPrime/sg-fitness-demo",
-    "updated_at": "2026-12-22T07:34:19Z"
+    "updated_at": "2026-12-22T14:15:29Z"
   },
   {
     "name": "sb-sons-jewellers-demo",
